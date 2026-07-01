@@ -1,0 +1,105 @@
+﻿@model IEnumerable<PostreriaProyecto.Models.Postre>
+
+@{
+    Layout = null;
+    ViewData["Title"] = "Catálogo — Dulce Tentación";
+    string nombreUsuario = ViewBag.NombreUsuario ?? "Invitado";
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Tentación — Catálogo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/pasteleria.css">
+</head>
+<body class="app-body">
+
+    <!-- ══════════════ NAVBAR ══════════════ -->
+    <nav class="app-nav">
+        <span class="app-brand">🍰 Dulce Tentación</span>
+        <div class="nav-right">
+            <span class="nav-user">Hola, @nombreUsuario</span>
+            <button class="cart-btn" onclick="abrirModal('modalCarrito')">
+                🛒 Carrito
+                <span class="cart-badge" id="cartCount">0</span>
+            </button>
+            <a href="/Account/Logout" class="nav-logout">Salir</a>
+        </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <div class="cliente-hero">
+        <div>
+            <h1>¿Qué se te antoja hoy?</h1>
+            <p>Postres frescos, hechos con amor 🩷</p>
+        </div>
+        <span class="hero-emoji">🧁</span>
+    </div>
+
+    @if (ViewBag.SuccessMsg != null)
+    {
+        <div class="alert-success">✅ @ViewBag.SuccessMsg</div>
+    }
+
+    <!-- ══════════════ TABS DE CATEGORÍAS ══════════════ -->
+    <div class="categoria-tabs">
+        <button class="cat-tab active" onclick="filtrarCategoria('Todos', this)">Todos</button>
+        @foreach (var cat in Model.Select(p => p.Categoria).Distinct())
+        {
+            <button class="cat-tab" onclick="filtrarCategoria('@cat', this)">@cat</button>
+        }
+    </div>
+
+    <!-- ══════════════ GRID DE POSTRES ══════════════ -->
+    <div class="postres-section">
+        <div class="postres-grid" id="postresGrid">
+            @foreach (var postre in Model)
+            {
+                <div class="postre-card" data-categoria="@postre.Categoria">
+                    <div class="postre-img">@postre.Emoji</div>
+                    <div class="postre-body">
+                        <p class="postre-nombre">@postre.Nombre</p>
+                        <p class="postre-desc">@postre.Descripcion</p>
+                        <div class="postre-footer">
+                            <span class="postre-precio">$@postre.Precio</span>
+                            <button class="add-btn"
+                                    onclick="agregarAlCarrito(@postre.Id, '@postre.Nombre', @postre.Precio, '@postre.Emoji')">
+                                +
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- ══════════════ POPUP CARRITO ══════════════ -->
+    <div class="modal-overlay carrito-overlay" id="modalCarrito">
+        <div class="carrito-panel">
+            <div class="carrito-header">
+                <span class="carrito-title">🛒 Mi carrito</span>
+                <button class="modal-close" onclick="cerrarModal('modalCarrito')">✕</button>
+            </div>
+
+            <div class="carrito-items" id="carritoItems">
+                <!-- JS renderiza aquí -->
+            </div>
+
+            <div class="carrito-footer">
+                <div class="carrito-total">
+                    <span>Total</span>
+                    <span id="carritoTotal">$0</span>
+                </div>
+                <button class="form-btn" onclick="confirmarPedido()">Confirmar pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/js/pasteleria.js"></script>
+    <script src="~/js/carrito.js"></script>
+</body>
+</html>
+

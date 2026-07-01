@@ -1,0 +1,150 @@
+﻿@model PostreriaProyecto.Models.LoginViewModel
+
+@{
+    Layout = null;
+    ViewData["Title"] = "Iniciar sesión";
+    bool abrirRegistro = TempData["AbrirRegistro"]?.ToString() == "true";
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Tentación — Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/pasteleria.css">
+</head>
+<body class="login-body">
+
+    <!-- ══════════════ CONTENEDOR PRINCIPAL ══════════════ -->
+    <div class="login-wrapper">
+
+        <!-- SLIDER -->
+        <div class="login-slider">
+            <div class="slide active" id="slide0">
+                <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&q=80')"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-text">
+                    <span class="slide-emoji">🎂</span>
+                    <h2>Pasteles artesanales para cada ocasión</h2>
+                    <p>Hechos con amor y los mejores ingredientes</p>
+                </div>
+            </div>
+            <div class="slide" id="slide1">
+                <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800&q=80')"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-text">
+                    <span class="slide-emoji">🍰</span>
+                    <h2>Cheesecakes cremosos y originales</h2>
+                    <p>Sabores únicos que te dejarán sin palabras</p>
+                </div>
+            </div>
+            <div class="slide" id="slide2">
+                <div class="slide-bg" style="background-image:url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=800&q=80')"></div>
+                <div class="slide-overlay"></div>
+                <div class="slide-text">
+                    <span class="slide-emoji">🧁</span>
+                    <h2>Cupcakes personalizados a tu gusto</h2>
+                    <p>El detalle perfecto para cualquier celebración</p>
+                </div>
+            </div>
+            <!-- Dots de navegación -->
+            <div class="slider-dots">
+                <button class="dot active" onclick="goSlide(0)" aria-label="Slide 1"></button>
+                <button class="dot" onclick="goSlide(1)" aria-label="Slide 2"></button>
+                <button class="dot" onclick="goSlide(2)" aria-label="Slide 3"></button>
+            </div>
+        </div>
+
+        <!-- FORMULARIO LOGIN -->
+        <div class="login-form-panel">
+            <p class="login-brand">Dulce Tentación</p>
+            <p class="login-tagline">Pastelería & Postres</p>
+            <h1 class="login-heading">Bienvenido</h1>
+
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert-error">
+                    @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                    {
+                        <span>@error.ErrorMessage</span>
+                    }
+                </div>
+            }
+
+            <form method="post" asp-action="Login" asp-controller="Account">
+                @Html.AntiForgeryToken()
+                <label class="form-label">Correo electrónico</label>
+                <input asp-for="Email" class="form-input" placeholder="tu@correo.com" autocomplete="email">
+                <span asp-validation-for="Email" class="field-error"></span>
+
+                <label class="form-label">Contraseña</label>
+                <input asp-for="Password" class="form-input" type="password" placeholder="••••••••">
+                <span asp-validation-for="Password" class="field-error"></span>
+
+                <p class="form-forgot">¿Olvidaste tu contraseña?</p>
+                <button type="submit" class="form-btn">Iniciar sesión</button>
+            </form>
+
+            <div class="form-divider">
+                <span class="divider-line"></span>
+                <span class="divider-text">o</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <button class="form-link" onclick="abrirModal('modalRegistro')">
+                ¿No tienes cuenta? Regístrate
+            </button>
+        </div>
+    </div>
+
+    <!-- ══════════════ POPUP REGISTRO ══════════════ -->
+    <div class="modal-overlay" id="modalRegistro">
+        <div class="modal-box">
+            <button class="modal-close" onclick="cerrarModal('modalRegistro')">✕</button>
+            <p class="modal-title">🍰 Crear cuenta</p>
+            <p class="modal-subtitle">Únete y disfruta de nuestros postres</p>
+
+            @if (TempData["RegisterError"] != null)
+            {
+                <div class="alert-error">@TempData["RegisterError"]</div>
+            }
+
+            <form method="post" asp-action="Register" asp-controller="Account">
+                @Html.AntiForgeryToken()
+                <div class="form-row-2">
+                    <div>
+                        <label class="form-label">Nombre</label>
+                        <input name="Nombre" class="form-input" placeholder="Ana" required>
+                    </div>
+                    <div>
+                        <label class="form-label">Apellido</label>
+                        <input name="Apellido" class="form-input" placeholder="García" required>
+                    </div>
+                </div>
+                <label class="form-label">Correo electrónico</label>
+                <input name="Email" type="email" class="form-input" placeholder="tu@correo.com" required>
+
+                <label class="form-label">Contraseña</label>
+                <input name="Password" type="password" class="form-input" placeholder="Mínimo 8 caracteres" required minlength="8">
+
+                <label class="form-label">Confirmar contraseña</label>
+                <input name="ConfirmPassword" type="password" class="form-input" placeholder="Repite tu contraseña" required>
+
+                <button type="submit" class="form-btn" style="margin-top:.5rem">Crear mi cuenta</button>
+            </form>
+            <p class="modal-terms">Al registrarte aceptas nuestros <span class="link-text">términos y condiciones</span></p>
+        </div>
+    </div>
+
+    <script src="~/js/pasteleria.js"></script>
+    <script>
+        // Abrir modal de registro si hubo error en el servidor
+        @if (abrirRegistro)
+        {
+            <text>abrirModal('modalRegistro');</text>
+        }
+    </script>
+</body>
+</html>

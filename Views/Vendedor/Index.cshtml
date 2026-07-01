@@ -1,0 +1,144 @@
+﻿@model IEnumerable<PostreriaProyecto.Models.Postre>
+
+@{
+    Layout = null;
+    ViewData["Title"] = "Panel Vendedor — Dulce Tentación";
+
+    string nombreAdmin = ViewBag.NombreAdmin ?? "Admin";
+
+    string fechaHoy = DateTime.Now.ToString(
+        "dddd d 'de' MMMM",
+        new System.Globalization.CultureInfo("es-MX")
+    );
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Tentación — Vendedor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/pasteleria.css">
+</head>
+<body class="app-body vendedor-body">
+
+    <div class="vendedor-layout">
+
+        <!-- ══════ SIDEBAR ══════ -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                🍰 Dulce Tentación
+                <span>Panel vendedor</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a class="sidebar-item active" href="#">📊 Inicio</a>
+                <a class="sidebar-item" href="#">📦 Pedidos</a>
+                <a class="sidebar-item" href="#">🍰 Productos</a>
+                <a class="sidebar-item" href="#">👥 Clientes</a>
+                <a class="sidebar-item" href="#">📈 Reportes</a>
+            </nav>
+            <a class="sidebar-item sidebar-logout" href="/Account/Logout">🚪 Cerrar sesión</a>
+        </aside>
+
+        <!-- ══════ CONTENIDO PRINCIPAL ══════ -->
+        <main class="vendedor-main">
+            <div class="vendedor-topbar">
+                <span class="vendedor-topbar-title">Resumen del día</span>
+                <span class="vendedor-topbar-user">@nombreAdmin · @fechaHoy</span>
+            </div>
+
+            <div class="vendedor-content">
+
+                <!-- MÉTRICAS -->
+                <div class="metricas-grid">
+                    <div class="metrica-card">
+                        <p class="metrica-label">Ventas hoy</p>
+                        <p class="metrica-valor">$3,240</p>
+                        <p class="metrica-delta positive">↑ +12% vs ayer</p>
+                    </div>
+                    <div class="metrica-card">
+                        <p class="metrica-label">Pedidos</p>
+                        <p class="metrica-valor">18</p>
+                        <p class="metrica-delta positive">↑ 3 nuevos</p>
+                    </div>
+                    <div class="metrica-card">
+                        <p class="metrica-label">En preparación</p>
+                        <p class="metrica-valor">7</p>
+                        <p class="metrica-delta warning">⏳ pendientes</p>
+                    </div>
+                    <div class="metrica-card">
+                        <p class="metrica-label">Productos activos</p>
+                        <p class="metrica-valor">@Model.Count()</p>
+                        <p class="metrica-delta">en catálogo</p>
+                    </div>
+                </div>
+
+                <!-- DOS COLUMNAS -->
+                <div class="vendedor-cols">
+
+                    <!-- PEDIDOS RECIENTES -->
+                    <div>
+                        <h2 class="panel-title">Pedidos recientes</h2>
+                        <div class="panel-box">
+                            <div class="pedido-row">
+                                <div>
+                                    <div class="pedido-cliente">María García</div>
+                                    <div class="pedido-detalle">Pastel Chocolate · 1 pza</div>
+                                </div>
+                                <span class="chip chip-pendiente">Pendiente</span>
+                            </div>
+                            <div class="pedido-row">
+                                <div>
+                                    <div class="pedido-cliente">Luis Ramírez</div>
+                                    <div class="pedido-detalle">Cupcakes x6</div>
+                                </div>
+                                <span class="chip chip-preparando">Preparando</span>
+                            </div>
+                            <div class="pedido-row">
+                                <div>
+                                    <div class="pedido-cliente">Ana Torres</div>
+                                    <div class="pedido-detalle">Cheesecake Oreo · 1 pza</div>
+                                </div>
+                                <span class="chip chip-entregado">Entregado</span>
+                            </div>
+                            <div class="pedido-row">
+                                <div>
+                                    <div class="pedido-cliente">Pedro López</div>
+                                    <div class="pedido-detalle">Flan napolitano · 2 pza</div>
+                                </div>
+                                <span class="chip chip-pendiente">Pendiente</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CATÁLOGO DE PRODUCTOS -->
+                    <div>
+                        <h2 class="panel-title">
+                            Catálogo
+                            <button class="btn-agregar">+ Agregar</button>
+                        </h2>
+                        <div class="panel-box">
+                            @foreach (var postre in Model)
+                            {
+                                <div class="producto-row">
+                                    <div class="producto-emoji">@postre.Emoji</div>
+                                    <div class="producto-info">
+                                        <div class="producto-nombre">@postre.Nombre</div>
+                                        <div class="producto-cat">@postre.Categoria</div>
+                                    </div>
+                                    <span class="producto-precio">$@postre.Precio</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="~/js/pasteleria.js"></script>
+</body>
+</html>
+

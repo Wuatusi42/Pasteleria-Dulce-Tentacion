@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\controllers\\accountcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:controllers\\accountcontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\controllers\\vendedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:controllers\\vendedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\wwwroot\\js\\carrito.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:wwwroot\\js\\carrito.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\views\\vendedor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:views\\vendedor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\views\\cliente\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:views\\cliente\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:models\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\wwwroot\\css\\pasteleria.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:wwwroot\\css\\pasteleria.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\wwwroot\\js\\pasteleria.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:wwwroot\\js\\pasteleria.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\models\\carritoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:models\\carritoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\models\\postre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:models\\postre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|c:\\users\\cesar luis\\source\\repos\\postreriaproyecto\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3762734A-3C18-4D7C-B816-3EA6CB9CCD40}|PostreriaProyecto.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T04:01:59.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Pasteleria.css",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\wwwroot\\css\\Pasteleria.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\Pasteleria.css",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\wwwroot\\css\\Pasteleria.css",
+              "RelativeToolTip": "wwwroot\\css\\Pasteleria.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOQDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-24T04:01:19.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "carrito.js",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\wwwroot\\js\\carrito.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\carrito.js",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\wwwroot\\js\\carrito.js",
+              "RelativeToolTip": "wwwroot\\js\\carrito.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-24T04:00:26.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pasteleria.js",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\wwwroot\\js\\pasteleria.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\pasteleria.js",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\wwwroot\\js\\pasteleria.js",
+              "RelativeToolTip": "wwwroot\\js\\pasteleria.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-24T03:59:06.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController .cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\AccountController .cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController .cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\AccountController .cs",
+              "RelativeToolTip": "Controllers\\AccountController .cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:50:20.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarritoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\CarritoItem.cs",
+              "RelativeDocumentMoniker": "Models\\CarritoItem.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\CarritoItem.cs",
+              "RelativeToolTip": "Models\\CarritoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:45:23.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:45:05.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Views\\Vendedor\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Vendedor\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Views\\Vendedor\\Index.cshtml",
+              "RelativeToolTip": "Views\\Vendedor\\Index.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-24T03:42:02.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Views\\Cliente\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cliente\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Views\\Cliente\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cliente\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-24T03:41:49.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-24T03:41:07.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Postre.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\Postre.cs",
+              "RelativeDocumentMoniker": "Models\\Postre.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\Postre.cs",
+              "RelativeToolTip": "Models\\Postre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:39:23.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\RegisterViewModel.cs",
+              "RelativeToolTip": "Models\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:39:07.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:38:43.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VendedorController.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\VendedorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VendedorController.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\VendedorController.cs",
+              "RelativeToolTip": "Controllers\\VendedorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:38:26.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:38:09.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Cesar Luis\\source\\repos\\PostreriaProyecto\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:37:21.699Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
